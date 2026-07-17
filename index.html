@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ta">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ஒபதியா — எபிரெயம்–தமிழ் இடைவரி மற்றும் சொல் ஒப்பமைப்பு">
+  <title>ஒபதியா | Hebrew–Tamil Interlinear</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">எபிரெயம்–தமிழ் சொல் ஒப்பமைப்பு</p>
+      <h1>ஒபதியா</h1>
+      <p class="subtitle">Checked Hebrew–Tamil interlinear edition</p>
+      <div id="summary" class="summary" aria-label="Project summary"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="controls" aria-label="Display controls">
+      <label>வசனம்
+        <select id="verseSelect" aria-label="Select verse"></select>
+      </label>
+      <label class="search-label">தேடுக
+        <input id="search" type="search" placeholder="தமிழ், எபிரெயம், Strong’s…">
+      </label>
+      <div class="toggles">
+        <label><input id="toggleMeta" type="checkbox" checked> Strong’s / lemma / morphology</label>
+        <label><input id="toggleReview" type="checkbox" checked> திருத்தக் குறிப்பு</label>
+      </div>
+    </section>
+
+    <section class="legend" aria-label="Legend">
+      <span><i class="dot changed"></i> திருத்தப்பட்ட வசனம்</span>
+      <span><i class="dot passed"></i> மாற்றம் தேவையில்லை</span>
+      <span>ஒவ்வொரு அட்டையிலும் மேலே எபிரெயம்; கீழே அதற்குச் சமமான தமிழ்.</span>
+    </section>
+
+    <div id="status" class="status" role="status"></div>
+    <section id="verses" class="verses" aria-live="polite"></section>
+  </main>
+
+  <footer>
+    <p>CC BY-SA 4.0 · Original work attribution: Door43 / unfoldingWord resources.</p>
+    <p>This reader is a static publication view; translationCore remains the authoritative checking project.</p>
+  </footer>
+  <script src="data/obadiah-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

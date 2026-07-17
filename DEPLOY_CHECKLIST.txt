@@ -1,0 +1,12 @@
+GitHub Pages deployment checklist
+=================================
+
+[ ] You have permission to publish the Tamil translation publicly.
+[ ] Repository visibility is appropriate (public for GitHub Free Pages).
+[ ] All files from this folder are at the repository root.
+[ ] LICENSE.md has not been removed.
+[ ] Settings > Pages > Deploy from a branch is selected.
+[ ] Branch is main and folder is /(root).
+[ ] The published site opens and Tamil/Hebrew characters render correctly.
+[ ] Search, verse filter, metadata toggle, and review toggle work.
+[ ] On future translation changes, the website data is regenerated.
